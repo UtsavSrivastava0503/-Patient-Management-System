@@ -83,10 +83,4 @@ Interactive API documentation is at http://127.0.0.1:8000/docs
 | `bmi` | number | Calculated |
 | `verdict` | string | Calculated |
 
-## Known limitations
 
-- No login or access control, so do not use it with real patient data.
-- A BMI of 25 to 29.9 is labelled `Normal` instead of `Overweight`.
-- Editing a patient cannot change gender to `others`.
-- The `/create` route is defined twice in `main.py`.
-- A JSON file is not safe for many users writing at the same time.
