@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patient records</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="side" aria-label="Main">
+  <strong>Patient records</strong>
+  <a href="#/" data-nav="">Dashboard</a>
+  <a href="#/patients" data-nav="patients">Patients</a>
+  <a href="#/new" data-nav="new">Add patient</a>
+</nav>
+<div class="work">
+  <header class="top">
+    <form id="find" role="search"><input id="findq" type="search" placeholder="Find by name, ID or city  ( / )" aria-label="Find patient"></form>
+    <span id="mode"></span>
+  </header>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="toast" role="status"></div>
+<dialog id="confirm" aria-labelledby="ct">
+  <h2 id="ct">Delete patient record?</h2>
+  <p id="cm"></p>
+  <form method="dialog" class="actions">
+    <button value="no" class="btn" autofocus>Keep record</button>
+    <button value="yes" class="btn danger">Delete record</button>
+  </form>
+</dialog>
+<script src="api.js"></script>
+<script src="preview-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
